@@ -1,0 +1,151 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #F3F4F6;
+  margin: 0;
+  color: #1E3A8A;
+}
+
+header {
+  background: #1E3A8A;
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 40px;
+  border-radius: 8px;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Navegação */
+nav {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+nav button {
+  background: #E0E7FF;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #1E3A8A;
+  font-weight: 600;
+}
+nav button.active {
+  background: #3B82F6;
+  color: white;
+}
+
+/* Formulários */
+form {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+input, select {
+  padding: 10px;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+}
+button[type=submit] {
+  background: #1E3A8A;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button[type=submit]:hover {
+  background: #3B82F6;
+}
+
+/* Tabelas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #E2E8F0;
+}
+th {
+  background: #E0E7FF;
+  text-align: left;
+}
+
+/* Login */
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(120deg, #1E3A8A, #3B82F6);
+}
+.login-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.login-logo {
+  width: 80px;
+  margin-bottom: 15px;
+}
+.login-box input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+}
+.login-box button {
+  background: #1E3A8A;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.login-box button:hover {
+  background: #3B82F6;
+}
+
+/* Botão sair */
+.logout {
+  background: #DC2626;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.logout:hover {
+  background: #B91C1C;
+}
+
+.hidden { display: none; }

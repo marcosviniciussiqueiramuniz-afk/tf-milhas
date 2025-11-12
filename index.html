@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<header>
+  <div class="logo-area">
+    <img src="logo.png" alt="TF Milhas" class="logo">
+    <h1>TF Milhas</h1>
+  </div>
+  <button id="logoutBtn" class="logout">Sair</button>
+</header>
+<body>
+  <div id="loginPage" class="login-container">
+    <div class="login-box">
+      <h2>TF Milhas</h2>
+      <input id="email" type="email" placeholder="Email" />
+      <input id="senha" type="password" placeholder="Senha" />
+      <button id="entrarBtn">Entrar</button>
+      <p style="font-size: 13px;">ou <a href="#" id="cadastroLink">Cadastre-se</a></p>
+    </div>
+     </div>
+
+  <div id="appPage" class="hidden">
+    <header>
+      <h1>TF Milhas – Dashboard</h1>
+      <button id="logoutBtn" class="logout">Sair</button>
+    </header>
+    <main>
+      <nav>
+        <button class="tab active" data-tab="clientes">Clientes</button>
+        <button class="tab" data-tab="contas">Contas</button>
+        <button class="tab" data-tab="viagens">Viagens</button>
+      </nav>
+
+      <section id="clientes">
+        <h3>Clientes</h3>
+        <form id="formClientes">
+          <input id="cliNome" placeholder="Nome" required>
+          <input id="cliContato" placeholder="Contato">
+          <button type="submit">Salvar</button>
+        </form>
+        <table id="tabelaClientes"><thead><tr><th>Nome</th><th>Contato</th></tr></thead><tbody></tbody></table>
+      </section>
+
+      <section id="contas" class="hidden">
+        <h3>Contas de Milhas</h3>
+        <form id="formContas">
+          <input id="contaPrograma" placeholder="Programa (Smiles, Latam...)">
+          <input id="contaNumero" placeholder="Número">
+          <input id="contaSaldo" type="number" placeholder="Saldo">
+          <button type="submit">Salvar</button>
+        </form>
+        <table id="tabelaContas"><thead><tr><th>Programa</th><th>Número</th><th>Saldo</th></tr></thead><tbody></tbody></table>
+      </section>
+
+      <section id="viagens" class="hidden">
+        <h3>Viagens</h3>
+        <form id="formViagens">
+          <select id="viaCliente"></select>
+          <select id="viaConta"></select>
+          <input id="viaDestino" placeholder="Destino">
+          <input id="viaCusto" type="number" placeholder="Custo">
+          <input id="viaVenda" type="number" placeholder="Venda">
+          <button type="submit">Salvar</button>
+        </form>
+        <table id="tabelaViagens"><thead><tr><th>Destino</th><th>Lucro</th></tr></thead><tbody></tbody></table>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
